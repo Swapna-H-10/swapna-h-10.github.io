@@ -83,7 +83,7 @@ nav a[aria-current]::after,nav a:hover::after {transform:scaleX(1)}
 h1 {font-size:clamp(4.5rem,7.45vw,6.65rem);color:#08392e;margin:1.05rem 0 .92rem;white-space:nowrap;letter-spacing:-.031em;word-spacing:.033em;-webkit-text-stroke:.018em}
 h1 span {color:var(--gold)}
 .role {display:flex;align-items:center;gap:1rem;font-size:clamp(1.25rem,1.85vw,1.8rem);letter-spacing:-.035em;color:var(--green-2);line-height:1.35;font-weight:400;-webkit-text-stroke:.024em}
-.role::before {content:"";width:2.9rem;height:2px;background:var(--gold)}
+.role::before,.role::after  {content:"";width:2.9rem;height:2px;background:var(--gold)}
 .intro {margin-top:1.22rem;font-size:clamp(1.05rem,1.35vw,1.19rem);line-height:1.67;max-width:28em;color:var(--body);text-wrap:pretty}
 .actions {display:flex;gap:1rem;margin-top:2rem}
 .actions .outline {padding-inline:1.8rem}
